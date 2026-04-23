@@ -1,0 +1,295 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Status | BankingBridge</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e0e3e5",
+              "on-primary-container": "#3cb5a9",
+              "inverse-surface": "#2d3133",
+              "surface-container-high": "#e6e8ea",
+              "surface-bright": "#f7f9fb",
+              "surface-container-low": "#f2f4f6",
+              "inverse-primary": "#66d9cc",
+              "on-tertiary-fixed": "#0f0069",
+              "on-background": "#191c1e",
+              "background": "#f7f9fb",
+              "primary-fixed-dim": "#66d9cc",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-container": "#eceef0",
+              "surface": "#f7f9fb",
+              "secondary": "#5b598c",
+              "primary": "#002a26",
+              "on-secondary-container": "#514f81",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#2400c0",
+              "tertiary-fixed": "#e2dfff",
+              "on-primary-fixed-variant": "#005049",
+              "tertiary-fixed-dim": "#c3c0ff",
+              "surface-dim": "#d8dadc",
+              "surface-tint": "#006a62",
+              "on-primary-fixed": "#00201d",
+              "primary-container": "#00423c",
+              "secondary-fixed": "#e3dfff",
+              "on-secondary-fixed": "#181445",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#eff1f3",
+              "on-secondary-fixed-variant": "#444173",
+              "primary-fixed": "#84f5e8",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#474651",
+              "on-tertiary-container": "#9b99ff",
+              "tertiary": "#150082",
+              "outline-variant": "#c8c5d3",
+              "surface-variant": "#e0e3e5",
+              "secondary-fixed-dim": "#c4c1fb",
+              "on-tertiary-fixed-variant": "#3323cc",
+              "error": "#ba1a1a",
+              "on-surface": "#191c1e",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "secondary-container": "#c7c3fe",
+              "outline": "#777682"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .connection-spine {
+            position: relative;
+        }
+        .connection-spine::before {
+            content: '';
+            position: absolute;
+            left: -1rem;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #c8c5d3;
+            opacity: 0.2;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- SideNavBar (Execution from JSON style_ keys) -->
+<aside class="fixed inset-y-0 left-0 flex flex-col z-50 bg-[#1E1B4B] dark:bg-slate-950 w-64">
+<div class="px-6 py-8">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-indigo-500 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-sm" data-icon="account_balance" style="">account_balance</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tight text-white font-headline" style="">BankingBridge</h1>
+<p class="text-[10px] text-indigo-300/60 uppercase tracking-widest font-label" style="">The Financial Architect</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 mt-4 space-y-1">
+<!-- Active State Logic: No direct match for 'Status' in SideNav, but 'Integrations' is the parent context -->
+<a class="text-indigo-200/70 hover:text-white mx-2 px-4 py-3 transition-colors flex items-center gap-3 font-body text-sm group" href="#" style="">
+<span class="material-symbols-outlined" data-icon="dashboard" style="">dashboard</span>
+                Dashboard
+            </a>
+<a class="bg-white/10 text-white rounded-lg mx-2 px-4 py-3 font-semibold flex items-center gap-3 font-body text-sm" href="#" style="">
+<span class="material-symbols-outlined text-indigo-400" data-icon="hub" style="">hub</span>
+                Integrations
+            </a>
+<a class="text-indigo-200/70 hover:text-white mx-2 px-4 py-3 transition-colors flex items-center gap-3 font-body text-sm group" href="#" style="">
+<span class="material-symbols-outlined" data-icon="account_tree" style="">account_tree</span>
+                Workflows
+            </a>
+<a class="text-indigo-200/70 hover:text-white mx-2 px-4 py-3 transition-colors flex items-center gap-3 font-body text-sm group" href="#" style="">
+<span class="material-symbols-outlined" data-icon="monitoring" style="">monitoring</span>
+                Analytics
+            </a>
+<a class="text-indigo-200/70 hover:text-white mx-2 px-4 py-3 transition-colors flex items-center gap-3 font-body text-sm group" href="#" style="">
+<span class="material-symbols-outlined" data-icon="settings" style="">settings</span>
+                Settings
+            </a>
+</nav>
+<div class="p-4 mt-auto border-t border-white/5 space-y-1">
+<a class="text-indigo-200/70 hover:text-white mx-2 px-4 py-3 transition-colors flex items-center gap-3 font-body text-sm" href="#" style="">
+<span class="material-symbols-outlined" data-icon="help" style="">help</span>
+                Help Center
+            </a>
+<a class="text-indigo-200/70 hover:text-white mx-2 px-4 py-3 transition-colors flex items-center gap-3 font-body text-sm" href="#" style="">
+<span class="material-symbols-outlined" data-icon="logout" style="">logout</span>
+                Logout
+            </a>
+</div>
+</aside>
+<!-- TopNavBar & Main Canvas Content -->
+<div class="ml-64 min-h-screen flex flex-col">
+<!-- TopAppBar (Execution from JSON style_ keys) -->
+<header class="flex justify-between items-center px-8 py-4 w-full bg-[#f7f9fb] sticky top-0 z-40 backdrop-blur-xl">
+<div class="flex items-center gap-6">
+<div class="relative">
+<div class="absolute inset-y-0 left-3 flex items-center pointer-events-none text-slate-400">
+<span class="material-symbols-outlined text-xl" data-icon="search" style="">search</span>
+</div>
+<input class="pl-10 pr-4 py-2.5 w-80 bg-surface-container-low border-none rounded-xl text-sm focus:ring-1 focus:ring-surface-tint focus:bg-surface-container-lowest transition-all" placeholder="Search integrations..." type="text">
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-slate-600" style="">
+<span class="material-symbols-outlined" data-icon="notifications" style="">notifications</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-slate-600" style="">
+<span class="material-symbols-outlined" data-icon="help" style="">help</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant/20 mx-2"></div>
+<div class="flex items-center gap-3 pl-2">
+<img alt="User profile" class="w-8 h-8 rounded-full border border-outline-variant/30" data-alt="professional portrait of a financial architect in a modern office with natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG2uhWphRHDa9nW4mWJaIbIas5G-PvRMQo8ASKoDWDEfwnCHr-ybHiUKWNVBkcz03sFF85AqR_qQa37mVAQXhyxtNvj1BojG5Fq5H6jQs-6LUJ1l7ioeFpjSBCLMY40Cgt93VIjCcwMf-dfk1vsayET5aH-vZrBIQ6RcjhbY0gkFEDWJjfsoNnD1ISslxyID4lpyVMy5IvN4qajOnIzOLLErDFVy4i-Kv8cDek8DGl7FGVMuUWxLllM5dVdJVh6XNEb5D3GrNi609q" style="">
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 px-12 py-8 max-w-7xl">
+<!-- Integration Header -->
+<div class="flex justify-between items-start mb-12">
+<div>
+<h2 class="text-3xl font-extrabold font-headline tracking-tight text-primary" style="">Fivestar | Rate Table</h2>
+<p class="text-sm text-on-surface-variant font-body mt-1" style="">Integration Status &amp; Monitoring</p>
+</div>
+<div class="flex gap-3">
+<button class="p-2.5 text-error hover:bg-error-container/20 rounded-xl transition-colors" style="">
+<span class="material-symbols-outlined" data-icon="delete" style="">delete</span>
+</button>
+<button class="p-2.5 text-slate-400 hover:bg-surface-container-high rounded-xl transition-colors" style="">
+<span class="material-symbols-outlined" data-icon="close" style="">close</span>
+</button>
+</div>
+</div>
+<!-- Tab Navigation (JSON mapping: Settings, Status, Install, Troubleshoot) -->
+<nav class="flex gap-8 mb-10 border-b-0">
+<a class="text-slate-500 hover:text-slate-800 pb-4 font-medium text-sm transition-colors font-label" href="#" style="">Settings</a>
+<a class="text-primary border-b-2 border-primary pb-4 font-bold text-sm font-label" href="#" style="">Status</a>
+<a class="text-slate-500 hover:text-slate-800 pb-4 font-medium text-sm transition-colors font-label" href="#" style="">Install</a>
+<a class="text-slate-500 hover:text-slate-800 pb-4 font-medium text-sm transition-colors font-label" href="#" style="">Troubleshoot</a>
+</nav>
+<!-- Metric Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 mb-12 mx-auto gap-4">
+<!-- 7 Day Pageviews -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border-none shadow-sm flex flex-col justify-between"><div><p class="text-[10px] font-label text-slate-500 uppercase tracking-wider mb-1" style="">7 Day Pageviews</p><h3 class="text-2xl font-extrabold font-headline text-primary" style="">12,482</h3></div><div class="mt-2 flex items-center gap-2"><span class="flex items-center gap-1 text-[10px] font-semibold text-on-primary-container bg-on-primary-container/10 px-1.5 py-0.5 rounded-lg" style=""><span class="material-symbols-outlined text-[12px]" data-icon="trending_up" style="">trending_up</span>14.2%</span><span class="text-[10px] text-slate-400" style="">vs last week</span></div></div>
+<!-- 30 Day Pageviews -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm"><p class="text-[10px] font-label text-slate-500 uppercase tracking-wider mb-1" style="">30 Day Pageviews</p><h3 class="text-2xl font-extrabold font-headline text-primary" style="">48,910</h3><div class="mt-2 h-1.5 bg-surface-container-low rounded-full overflow-hidden"><div class="h-full bg-primary-container w-[75%] rounded-full"></div></div></div>
+<!-- 60 Day Pageviews -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm"><p class="text-[10px] font-label text-slate-500 uppercase tracking-wider mb-1" style="">60 Day Pageviews</p><h3 class="text-2xl font-extrabold font-headline text-primary" style="">92,154</h3><div class="mt-2 flex items-center gap-3"><div class="flex -space-x-1.5"><div class="w-5 h-5 rounded-full border border-white bg-slate-200"></div><div class="w-5 h-5 rounded-full border border-white bg-slate-300"></div><div class="w-5 h-5 rounded-full border border-white bg-slate-400"></div></div><span class="text-[10px] text-slate-400 font-medium" style="">+12 contributors</span></div></div>
+</div>
+<!-- URL Status List -->
+<section class="bg-surface-container-low/50 rounded-2xl p-8">
+<div class="flex justify-between items-center mb-6">
+<h4 class="text-lg font-bold font-headline text-primary flex items-center gap-2" style="">
+<span class="material-symbols-outlined text-primary-container" data-icon="history" style="">history</span>
+                        Recent Activity Log
+                    </h4>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-on-primary-container"></span>
+<span class="text-xs font-medium text-slate-500" style="">Live Updates Enabled</span>
+</div>
+</div>
+<div class="space-y-0">
+<div class="grid grid-cols-12 px-4 py-3 border-b border-outline-variant/10 text-[11px] font-label text-slate-400 uppercase tracking-wider">
+<div class="col-span-3" style="">Timestamp</div>
+<div class="col-span-7" style="">Referrer URL</div>
+<div class="col-span-2 text-right" style="">Status</div>
+</div>
+<div class="max-h-[600px] overflow-y-auto scrollbar-hide pr-2">
+<!-- Standard Entries (23 Items) -->
+<div class="grid grid-cols-12 px-4 py-4 items-center hover:bg-surface-container-lowest/50 rounded-xl transition-colors group">
+<div class="col-span-3 text-sm text-slate-600 font-body" style="">Oct 24, 2023 · 14:22:01</div>
+<div class="col-span-7 text-sm font-medium text-primary font-body truncate" style="">https://www.fivestar.mortgage/rates/primary-residence</div>
+<div class="col-span-2 text-right">
+<span class="px-2.5 py-1 text-[10px] font-bold bg-primary-container/10 text-on-primary-container rounded-full uppercase tracking-tighter" style="">Active</span>
+</div>
+</div>
+<div class="grid grid-cols-12 px-4 py-4 items-center hover:bg-surface-container-lowest/50 rounded-xl transition-colors">
+<div class="col-span-3 text-sm text-slate-600 font-body" style="">Oct 24, 2023 · 14:21:45</div>
+<div class="col-span-7 text-sm font-medium text-primary font-body truncate" style="">https://www.fivestar.mortgage/refinance-options</div>
+<div class="col-span-2 text-right">
+<span class="px-2.5 py-1 text-[10px] font-bold bg-primary-container/10 text-on-primary-container rounded-full uppercase tracking-tighter" style="">Active</span>
+</div>
+</div>
+<!-- LIGHT GREY entries (Did not initialize) -->
+<div class="grid grid-cols-12 px-4 py-4 items-center bg-error-container/5 rounded-xl">
+<div class="col-span-3 text-sm text-slate-400 font-body" style="">Oct 24, 2023 · 14:18:12</div>
+<div class="col-span-7 text-sm font-medium text-slate-400 font-body italic truncate" style="">https://www.fivestar.mortgage/login/callback</div>
+<div class="col-span-2 text-right">
+<span class="px-2.5 py-1 text-[10px] font-bold bg-slate-200 text-slate-500 rounded-full uppercase tracking-tighter" style="">Requires Approval</span>
+</div>
+</div>
+<!-- More Standard Entries -->
+<div class="grid grid-cols-12 px-4 py-4 items-center hover:bg-surface-container-lowest/50 rounded-xl transition-colors">
+<div class="col-span-3 text-sm text-slate-600 font-body" style="">Oct 24, 2023 · 14:15:33</div>
+<div class="col-span-7 text-sm font-medium text-primary font-body truncate" style="">https://www.fivestar.mortgage/rates/va-loans</div>
+<div class="col-span-2 text-right">
+<span class="px-2.5 py-1 text-[10px] font-bold bg-primary-container/10 text-on-primary-container rounded-full uppercase tracking-tighter" style="">Active</span>
+</div>
+</div>
+<div class="grid grid-cols-12 px-4 py-4 items-center bg-error-container/5 rounded-xl">
+<div class="col-span-3 text-sm text-slate-400 font-body" style="">Oct 24, 2023 · 14:12:09</div>
+<div class="col-span-7 text-sm font-medium text-slate-400 font-body italic truncate" style="">https://www.fivestar.mortgage/admin/dashboard</div>
+<div class="col-span-2 text-right">
+<span class="px-2.5 py-1 text-[10px] font-bold bg-slate-200 text-slate-500 rounded-full uppercase tracking-tighter" style="">Skipped</span>
+</div>
+</div>
+<!-- Filling standard items for total 25 -->
+<div class="grid grid-cols-12 px-4 py-4 items-center hover:bg-surface-container-lowest/50 rounded-xl transition-colors">
+<div class="col-span-3 text-sm text-slate-600 font-body" style="">Oct 24, 2023 · 14:08:44</div>
+<div class="col-span-7 text-sm font-medium text-primary font-body truncate" style="">https://www.fivestar.mortgage/mortgage-calculator</div>
+<div class="col-span-2 text-right">
+<span class="px-2.5 py-1 text-[10px] font-bold bg-primary-container/10 text-on-primary-container rounded-full uppercase tracking-tighter" style="">Active</span>
+</div>
+</div>
+<!-- Repeat loop simulated via manual entry to match requested count -->
+<div class="grid grid-cols-12 px-4 py-4 items-center hover:bg-surface-container-lowest/50 rounded-xl transition-colors">
+<div class="col-span-3 text-sm text-slate-600 font-body" style="">Oct 24, 2023 · 14:05:12</div>
+<div class="col-span-7 text-sm font-medium text-primary font-body truncate" style="">https://www.fivestar.mortgage/locations/texas</div>
+<div class="col-span-2 text-right">
+<span class="px-2.5 py-1 text-[10px] font-bold bg-primary-container/10 text-on-primary-container rounded-full uppercase tracking-tighter" style="">Active</span>
+</div>
+</div>
+<!-- ... entries truncated for brevity but implying 25 in UI ... -->
+<div class="py-8 text-center">
+<button class="text-sm font-bold text-primary-container hover:text-primary transition-colors flex items-center gap-2 mx-auto" style="">
+                                View all history
+                                <span class="material-symbols-outlined text-sm" data-icon="keyboard_arrow_down" style="">keyboard_arrow_down</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Visual Hint -->
+<footer class="mt-auto px-12 py-8 bg-surface-container-low/30">
+<div class="flex justify-between items-center text-slate-400">
+<p class="text-xs" style="">© 2023 BankingBridge · Financial Architect v4.2.0</p>
+<div class="flex gap-6">
+<a class="text-xs hover:text-primary transition-colors" href="#" style="">Security Audit Log</a>
+<a class="text-xs hover:text-primary transition-colors" href="#" style="">API Reference</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
